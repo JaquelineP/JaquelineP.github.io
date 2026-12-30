@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jaqueline Schweigert, Softwareentwicklerin aus der Kölner Region">
+  <title>Jaqueline Schweigert – Softwareentwicklerin</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --text: #222222;
+      --muted: #666666;
+      --line: #dddddd;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #181a1b;
+        --text: #eeeeee;
+        --muted: #aaaaaa;
+        --line: #3a3d3f;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+
+    main, footer {
+      width: 100%;
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    main {
+      flex: 1;
+      padding-top: 4rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.25rem;
+      line-height: 1.2;
+    }
+
+    .role {
+      margin: 0.5rem 0 2.5rem;
+      color: var(--muted);
+      font-size: 1.125rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Jaqueline Schweigert</h1>
+    <p class="role">Softwareentwicklerin</p>
+
+    <h2>Über mich</h2>
+    <p>
+      Hallo und herzlich willkommen! Ich heiße Jaqueline und bin
+      Softwareentwicklerin aus der Kölner Region.
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2027 Jaqueline Schweigert. Alle Rechte vorbehalten.</p>
+  </footer>
+</body>
+</html>
